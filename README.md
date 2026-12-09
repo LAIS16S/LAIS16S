@@ -1,130 +1,97 @@
-👋 Olá, eu sou Laís Sousa
 
-🎓 Estudante de Engenharia de Software
-🔐 Em formação em Cibersegurança
-💻 Interesse em Desenvolvimento de Software, Inteligência Artificial e Cybersecurity
+<h1 align="center">👩🏽‍💻 Laís Sousa | Desenvolvedora Freelancer</h1>
 
----
+<h3 align="center">
+  Desenvolvimento Web • Sistemas • Automação • Tecnologia
+</h3>
 
-👩‍💻 Sobre mim
+<p align="center">
+  Transformo ideias em soluções digitais para pessoas e pequenos negócios.
+</p>
 
-Sou estudante de Engenharia de Software e estou construindo minha carreira na área de tecnologia.
-
-Atualmente, estou desenvolvendo meus conhecimentos em programação, desenvolvimento web, banco de dados, Linux, Git/GitHub, Inteligência Artificial e fundamentos de Cibersegurança.
-
-Ainda estou no processo de aprendizado e não me considero uma profissional pronta. Meu objetivo é aprender na prática, desenvolver projetos, ganhar experiência profissional e evoluir continuamente.
-
-🎯 Meu objetivo de carreira é atuar futuramente na área de Cibersegurança.
+<p align="center">
+  <img src="https://img.shields.io/badge/Disponível-Para%20Projetos-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Freelancer-2027-blueviolet?style=for-the-badge" />
+</p>
 
 ---
 
-🛠️ Tecnologias que estou estudando
+## 👩‍💻 Sobre mim
 
-<div align="left">"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+Olá! Sou Laís Sousa, estudante de Engenharia de Software e desenvolvedora em formação.
 
-"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+Trabalho no desenvolvimento de soluções digitais, buscando ajudar profissionais, empreendedores e pequenas empresas a fortalecer sua presença online e organizar seus processos.
 
-"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+Meu objetivo é unir tecnologia, criatividade e praticidade para desenvolver projetos funcionais e acessíveis.
 
-"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 💼 Serviços que ofereço
 
-"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+🌐 **Criação de Sites**
+- Sites institucionais.
+- Sites profissionais.
+- Landing pages.
+- Páginas para divulgação de serviços.
 
-"SQL" (https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+🎨 **Desenvolvimento Web**
+- HTML5 e CSS3.
+- JavaScript.
+- Layout responsivo.
+- Personalização de páginas.
 
-"Linux" (https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+📋 **Sistemas e Organização**
+- Formulários digitais.
+- Sistemas de cadastro simples.
+- Controle financeiro básico.
+- Organização de informações.
 
-"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+🤖 **Tecnologia e Automação**
+- Pequenas automações.
+- Integração de ferramentas.
+- Soluções digitais com apoio de IA.
 
-"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## 🛠️ Tecnologias
 
-</div>---
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java,nodejs,mysql,git,github,vscode" />
+</p>
 
-📚 Atualmente estudando
+## 🚀 Projetos do meu portfólio
 
-- 🧠 Lógica de Programação
-- 💻 Engenharia de Software
-- 🐍 Python
-- ☕ Java
-- 🌐 HTML, CSS e JavaScript
-- 🗄️ Banco de Dados e SQL
-- 🐧 Linux
-- 🔧 Git e GitHub
-- 🤖 Inteligência Artificial
-- 🔐 Fundamentos de Cibersegurança
+| Projeto | Aplicação |
+|---|---|
+| Site Institucional | Pequenas empresas |
+| Landing Page | Divulgação de serviços |
+| Catálogo Digital | Produtos e negócios |
+| Formulário de Orçamento | Captação de clientes |
+| Calculadora | Ferramenta digital |
+| Controle Financeiro | Organização financeira |
+| Gerador de Senhas | Segurança digital |
 
----
+## 🎯 Meu compromisso
 
-🚀 Projetos
+- Comunicação clara com o cliente.
+- Organização e responsabilidade.
+- Soluções adaptadas às necessidades do projeto.
+- Design responsivo.
+- Aprendizado e melhoria contínua.
 
-Estou utilizando meus projetos para transformar o conhecimento estudado em prática.
+## 📩 Solicite um orçamento
 
-🔢 Calculadora
+Está precisando de um site ou solução digital?
 
-Projeto desenvolvido para praticar lógica de programação e conceitos básicos de desenvolvimento.
+Entre em contato para conversarmos sobre seu projeto.
 
-🌐 Projetos Web
+📧 E-mail: 
 
-Projetos desenvolvidos durante meus estudos utilizando HTML, CSS e JavaScript.
-
-🔐 Estudos de Cibersegurança
-
-Projetos e estudos voltados para a construção da minha base em:
-
-- Segurança da Informação
-- Linux
-- Redes
-- Vulnerabilidades
-- Boas práticas de segurança
-
----
-
-📈 Minha jornada
-
-Ano| Jornada
-🎓 2024| Início da graduação em Engenharia de Software
-📚 2025| Desenvolvimento da base em programação e tecnologia
-🚀 2026| Estudos em Software Engineering, IA e Cibersegurança
-🔐 Próximos passos| Estágio + experiência profissional + aprofundamento em Cybersecurity
-
----
-
-🎯 Objetivos
-
-- 💼 Conseguir minha primeira oportunidade em tecnologia
-- 👩‍💻 Desenvolver experiência profissional em Engenharia de Software
-- 🔐 Construir carreira em Cibersegurança
-- 🤖 Aprofundar conhecimentos em Inteligência Artificial
-- 🐧 Evoluir em Linux e redes
-- 🧪 Criar projetos práticos
-- 📚 Continuar estudando e me desenvolvendo
+🌐 GitHub:
+https://github.com/LAIS16S
 
 ---
 
-🌱 Minha filosofia
+<p align="center">
+  💜 Tecnologia, criatividade e dedicação em cada projeto.
+</p>
 
-«Não preciso saber tudo hoje. Preciso continuar aprendendo.»
-
-Este GitHub representa minha evolução: estudos, exercícios, projetos, erros, aprendizados e tudo que estou construindo ao longo da minha jornada.
-
----
-
-📊 GitHub
-
-<div align="center">"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=LAIS16S&show_icons=true&theme=tokyonight&hide_border=true)
-
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=LAIS16S&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>---
-
-📫 Contato
-
-🐙 GitHub: "LAIS16S" (https://github.com/LAIS16S)
-
-💼 LinkedIn: "https://www.linkedin.com/in/lais-ciber" (#)
-
----
-
-🌱 Em constante aprendizado.
-
-Construindo minha carreira um projeto de cada vez. 🚀
+<p align="center">
+  **Laís Sousa | Desenvolvedora Freelancer**
+</p>
