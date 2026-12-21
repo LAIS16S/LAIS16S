@@ -82,7 +82,7 @@ Está precisando de um site ou solução digital?
 Entre em contato para conversarmos sobre seu projeto.
 
 📧 E-mail: 
-
+lais.vc@live.com
 🌐 GitHub:
 https://github.com/LAIS16S
 
